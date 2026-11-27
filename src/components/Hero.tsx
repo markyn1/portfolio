@@ -46,7 +46,7 @@ export function Hero() {
             {'\n  '}<span className="p">back</span>: [<span className="s">'NestJS'</span>, <span className="s">'Express'</span>, <span className="s">'Django'</span>, <span className="s">'FastAPI'</span>, <span className="s">'Prisma'</span>],
             {'\n  '}<span className="p">dados</span>: [<span className="s">'PostgreSQL'</span>, <span className="s">'MariaDB'</span>, <span className="s">'MySQL'</span>, <span className="s">'Redis'</span>],
             {'\n  '}<span className="p">infra</span>: [<span className="s">'Docker'</span>, <span className="s">'Nginx'</span>, <span className="s">'Linux'</span>, <span className="s">'CI/CD'</span>, <span className="s">'Samba'</span>],
-            {'\n  '}<span className="p">ia</span>: [<span className="s">'MCP'</span>, <span className="s">'Conectores'</span>, <span className="s">'Webhooks'</span>, <span className="s">'Automações'</span>, <span className="s">'APIs de IA'</span>],
+            {'\n  '}<span className="p">ia</span>: [<span className="s">'MCP'</span>, <span className="s">'RAG'</span>, <span className="s">'LangChain'</span>, <span className="s">'Conectores'</span>, <span className="s">'Webhooks'</span>, <span className="s">'APIs de IA'</span>],
             {'\n  '}<span className="p">foco</span>: <span className="s">'do banco ao deploy'</span>,
             {'\n'}{'}'}
           </pre>
