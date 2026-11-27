@@ -33,6 +33,24 @@ function Card({ p, onOpen }: { p: Project; onOpen: () => void }) {
           </div>
           <h3>{p.title}</h3>
           <p>{p.tagline}</p>
+          <div className="card-sec">
+            <h4>Principais funções</h4>
+            <ul className="mini-ticks">
+              {p.highlights.slice(0, 3).map((h) => (
+                <li key={h}>{h}</li>
+              ))}
+            </ul>
+          </div>
+          {p.merit.length > 0 && (
+            <div className="card-merit">
+              <h4>Mérito técnico</h4>
+              <ul>
+                {p.merit.slice(0, 2).map((m) => (
+                  <li key={m}>{m}</li>
+                ))}
+              </ul>
+            </div>
+          )}
           <ul className="tags">
             {t.slice(0, 5).map((s) => (
               <li key={s}>{s}</li>

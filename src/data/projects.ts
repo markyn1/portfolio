@@ -1,3 +1,5 @@
+import { merit } from './merit'
+
 export type Category =
   | 'Sistemas web'
   | 'IA e mídia'
@@ -24,6 +26,7 @@ export type Project = {
   tags?: string[]
   notes: StackNote[]
   highlights: string[]
+  merit: string[]
   images: { src: string; alt: string }[]
   links: { label: string; href: string }[]
   repo: { visibility: 'public' | 'private'; href?: string }
@@ -36,7 +39,7 @@ const im = (dir: string, file: string, alt: string) => ({ src: `img/${dir}/${fil
 
 export const categories: Category[] = ['Sistemas web', 'IA e mídia', 'Dados e analytics', 'Sites', 'Infra e DevOps', 'Ferramentas', 'Acadêmico e estudos', 'Jogos']
 
-export const projects: Project[] = [
+const base: Omit<Project, 'merit'>[] = [
   /* ---------- Sistemas web ---------- */
   {
     id: 'formonline',
@@ -618,3 +621,5 @@ export const projects: Project[] = [
     repo: { visibility: 'private' },
   },
 ]
+
+export const projects: Project[] = base.map((p) => ({ ...p, merit: merit[p.id] ?? [] }))

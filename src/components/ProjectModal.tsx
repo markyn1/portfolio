@@ -84,12 +84,23 @@ export function ProjectModal({ project: p, onClose }: { project: Project; onClos
           <h4>A solução</h4>
           <p>{p.description}</p>
 
-          <h4>Destaques</h4>
+          <h4>Principais funcionalidades</h4>
           <ul className="ticks">
             {p.highlights.map((h) => (
               <li key={h}>{h}</li>
             ))}
           </ul>
+
+          {p.merit.length > 0 && (
+            <div className="merit-box">
+              <h4>Mérito técnico</h4>
+              <ul>
+                {p.merit.map((m) => (
+                  <li key={m}>{m}</li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           <h4>Tecnologias e o papel de cada uma</h4>
           <dl className="notes">
