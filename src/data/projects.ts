@@ -390,25 +390,6 @@ export const projects: Project[] = [
     links: [{ label: 'Repositório no GitHub', href: 'https://github.com/markyn1/lagartoemmovimento' }],
     repo: { visibility: 'public', href: 'https://github.com/markyn1/lagartoemmovimento' },
   },
-  {
-    id: 'skytech',
-    title: 'Landing page de provedor de internet',
-    tagline: 'Página de captação de um provedor de fibra, com planos e WhatsApp',
-    problem: 'O provedor precisava de uma página simples, rápida, que levasse o visitante direto para a conversa no WhatsApp.',
-    description: 'Landing page estática com seções de planos, sobre, diferenciais e contato, feita em HTML, SCSS e JavaScript, com foco em conversão.',
-    category: 'Sites',
-    context: 'Para cliente',
-    year: '2024',
-    notes: [
-      { tech: 'HTML', role: 'Estrutura semântica das seções.' },
-      { tech: 'SCSS', role: 'Estilos organizados em módulos.' },
-      { tech: 'JavaScript', role: 'Menu e interações da página.' },
-    ],
-    highlights: ['Chamada principal com botão para o WhatsApp', 'Seções de planos e diferenciais', 'Publicada como site estático'],
-    images: [im('skytech', '1', 'Página inicial do provedor')],
-    links: [{ label: 'Repositório no GitHub', href: 'https://github.com/markyn1/markivy.github.io' }],
-    repo: { visibility: 'public', href: 'https://github.com/markyn1/markivy.github.io' },
-  },
 
   /* ---------- Infra e DevOps ---------- */
   {
