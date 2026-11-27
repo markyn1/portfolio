@@ -14,8 +14,8 @@ export const profile = {
   links: {
     github: 'https://github.com/markyn1',
     company: 'https://markdigital.org',
-    linkedin: '', // preencher, ex.: https://www.linkedin.com/in/seu-perfil
-    email: '', // preencher, ex.: voce@dominio.com
+    linkedin: 'https://www.linkedin.com/in/marcosgarcia1/',
+    email: 'marcoshgpereira@gmail.com',
   },
   education: [
     { title: 'Bacharelado em Sistemas de Informação', place: 'Instituto Federal de Sergipe (IFS)', note: 'Desenvolvimento web, algoritmos, bancos de dados, redes e engenharia de software.' },

@@ -26,7 +26,7 @@ export function Contact() {
         </div>
         <footer className="foot">
           <span>© {new Date().getFullYear()} {profile.name}</span>
-          <span>Feito com React e Vite · publicado com GitHub Pages</span>
+          <span>Feito com React e Vite · publicado na minha VPS com deploy automático</span>
         </footer>
       </div>
     </section>
