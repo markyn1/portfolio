@@ -48,11 +48,6 @@ export const merit: Record<string, string[]> = {
     'Django multiempresa, com acesso por empresa e por cargo',
     'Desfazer uma importação inteira feita por engano',
   ],
-  'site-configuravel': [
-    'Um build por cliente: marca, textos, serviços e formulário vêm de variáveis de ambiente',
-    'Tema por variáveis de cor, sem tocar nos componentes',
-    'Configuração tipada em TypeScript, com seções opcionais',
-  ],
   lagarto: [
     'Next.js com TypeScript e Tailwind, responsivo e com foco em imagens',
     'Interface gerada com v0 e depois revisada e ajustada à mão',

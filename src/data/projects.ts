@@ -339,39 +339,6 @@ const base: Omit<Project, 'merit'>[] = [
 
   /* ---------- Sites ---------- */
   {
-    id: 'site-configuravel',
-    tags: ['javascript', 'css', 'html'],
-    title: 'Site configurável (white label)',
-    tagline: 'Uma base de landing page que veste a marca de cada negócio',
-    problem: 'Montar um site do zero demora, custa caro e atrasa a campanha. Cada site novo repete trabalho que já foi feito.',
-    description:
-      'Landing page em React em que marca, cores, textos, serviços e campos do formulário vêm de variáveis de ambiente. A mesma base atende uma clínica, uma barbearia e uma loja, com build por cliente.',
-    category: 'Sites',
-    context: 'Sob medida, white label',
-    year: '2026',
-    notes: [
-      { tech: 'React 19', role: 'Componentes das seções, todas lendo a configuração.' },
-      { tech: 'Vite', role: 'Build por modo: um arquivo de ambiente por marca.' },
-      { tech: 'TypeScript', role: 'Tipagem da configuração e dos conteúdos.' },
-      { tech: 'Tailwind CSS', role: 'Tema por variáveis de cor, sem tocar nos componentes.' },
-    ],
-    highlights: [
-      'Tema, logo, fonte e imagens por cliente, sem tocar no código',
-      'Serviços, menu e formulário definidos em JSON na configuração',
-      'Seções opcionais ligáveis e desligáveis',
-      'Botão flutuante e chamadas para o WhatsApp do cliente',
-    ],
-    images: [
-      im('site', 's-tres-marcas', 'A mesma página com três identidades'),
-      im('site', 'clinica', 'Clínica fictícia'),
-      im('site', 'barbearia', 'Barbearia fictícia'),
-      im('site', 'loja', 'Loja fictícia'),
-      im('site', 's-formulario', 'Formulário de agendamento'),
-    ],
-    links: [{ label: 'Estudo completo do projeto', href: MD + 'site-configuravel/' }],
-    repo: { visibility: 'private' },
-  },
-  {
     id: 'lagarto',
     tags: ['css', 'html', 'javascript'],
     title: 'Lagarto em Movimento',
