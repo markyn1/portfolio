@@ -1,23 +1,22 @@
 import { useState } from 'react'
 import { skillGroups } from '../data/skills'
 import { projects } from '../data/projects'
+import { matchesTech } from '../lib/match'
+import type { TechFilter } from '../App'
 
-export function Skills() {
+export function Skills({ onPick }: { onPick: (f: TechFilter) => void }) {
   const [active, setActive] = useState(skillGroups[0].id)
   const group = skillGroups.find((g) => g.id === active) ?? skillGroups[0]
-
-  // quantos projetos do portfólio citam cada tecnologia (busca simples pelo nome)
-  const usedIn = (name: string) => {
-    const key = name.toLowerCase().split(' ')[0]
-    return projects.filter((p) => p.stack.some((s) => s.toLowerCase().includes(key))).length
-  }
+  const countOf = (key?: string | null) => (key ? projects.filter((p) => matchesTech(p, key)).length : 0)
 
   return (
-    <section className="sec alt" id="tecnologias">
+    <section className="sec" id="tecnologias">
       <div className="wrap">
-        <p className="eyebrow reveal">02 / tecnologias</p>
+        <p className="eyebrow reveal">03 / tecnologias</p>
         <h2 className="reveal">Ferramentas que uso para entregar</h2>
-        <p className="sub reveal">As principais aparecem em destaque. O número mostra em quantos projetos deste portfólio a tecnologia foi usada.</p>
+        <p className="sub reveal">
+          As principais aparecem em destaque. O número indica em quantos projetos a tecnologia foi usada. <strong>Clique numa tecnologia</strong> para ver só os projetos que a usam.
+        </p>
 
         <div className="tabs reveal" role="tablist" aria-label="Grupos de tecnologias">
           {skillGroups.map((g) => (
@@ -31,11 +30,18 @@ export function Skills() {
           <p className="muted">{group.blurb}</p>
           <ul className="chips">
             {group.items.map((i) => {
-              const n = usedIn(i.name)
+              const n = countOf(i.key)
+              const cls = 'chip' + (i.main ? ' main' : '')
               return (
-                <li key={i.name} className={'chip' + (i.main ? ' main' : '')}>
-                  {i.name}
-                  {n > 0 && <em title={`Usado em ${n} projeto(s) deste portfólio`}>{n}</em>}
+                <li key={i.name}>
+                  {n > 0 ? (
+                    <button className={cls + ' clickable'} onClick={() => onPick({ key: i.key as string, label: i.name })} title={`Ver ${n} projeto(s) com ${i.name}`}>
+                      {i.name}
+                      <em>{n}</em>
+                    </button>
+                  ) : (
+                    <span className={cls}>{i.name}</span>
+                  )}
                 </li>
               )
             })}

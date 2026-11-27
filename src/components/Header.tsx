@@ -3,8 +3,10 @@ import { profile } from '../data/profile'
 
 const nav = [
   { href: '#sobre', label: 'Sobre' },
+  { href: '#capacidades', label: 'Habilidades' },
   { href: '#tecnologias', label: 'Tecnologias' },
   { href: '#projetos', label: 'Projetos' },
+  { href: '#trajetoria', label: 'Trajetória' },
   { href: '#deploy', label: 'DevOps' },
   { href: '#contato', label: 'Contato' },
 ]

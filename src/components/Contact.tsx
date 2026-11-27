@@ -12,7 +12,7 @@ export function Contact() {
   return (
     <section className="sec contact" id="contato">
       <div className="wrap">
-        <p className="eyebrow reveal">05 / contato</p>
+        <p className="eyebrow reveal">07 / contato</p>
         <h2 className="reveal">Vamos conversar?</h2>
         <p className="sub reveal">Procurando um desenvolvedor full stack para o seu time ou um sistema sob medida? Veja meu código no GitHub ou fale comigo.</p>
         <div className="contact-grid reveal">

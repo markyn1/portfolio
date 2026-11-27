@@ -18,7 +18,7 @@ export function Pipeline() {
   return (
     <section className="sec alt" id="deploy">
       <div className="wrap">
-        <p className="eyebrow reveal">04 / devops</p>
+        <p className="eyebrow reveal">06 / devops</p>
         <h2 className="reveal">Do código ao ar, sem intermediários</h2>
         <p className="sub reveal">Este é o fluxo que uso no site da minha empresa, markdigital.org. Cada push na main publica a nova versão sozinho.</p>
 

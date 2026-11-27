@@ -37,15 +37,21 @@ export function ProjectModal({ project: p, onClose }: { project: Project; onClos
         <div className="modal-media">
           {img ? (
             <>
-              <div className="shot">
-                <div className="shot-bar" aria-hidden="true"><i /><i /><i /></div>
-                <img src={img.src} alt={img.alt} />
+              <div className="shot-wrap">
+                <div className="shot">
+                  <div className="shot-bar" aria-hidden="true"><i /><i /><i /></div>
+                  <img src={img.src} alt={img.alt} />
+                </div>
+                {n > 1 && (
+                  <>
+                    <button className="nav-arrow left" onClick={() => go(-1)} aria-label="Imagem anterior">‹</button>
+                    <button className="nav-arrow right" onClick={() => go(1)} aria-label="Próxima imagem">›</button>
+                  </>
+                )}
               </div>
-              <p className="shot-cap">{img.alt}</p>
+              <p className="shot-cap">{img.alt}{n > 1 && <span> · {idx + 1} de {n}</span>}</p>
               {n > 1 && (
                 <>
-                  <button className="nav-arrow left" onClick={() => go(-1)} aria-label="Imagem anterior">‹</button>
-                  <button className="nav-arrow right" onClick={() => go(1)} aria-label="Próxima imagem">›</button>
                   <div className="thumbs" role="tablist" aria-label="Imagens do projeto">
                     {p.images.map((im, i) => (
                       <button key={im.src} className={'thumb' + (i === idx ? ' on' : '')} onClick={() => setIdx(i)} aria-label={`Imagem ${i + 1}: ${im.alt}`}>
@@ -59,30 +65,41 @@ export function ProjectModal({ project: p, onClose }: { project: Project; onClos
           ) : (
             <div className="no-shot">
               <strong>{p.title}</strong>
-              <span>Sem imagens públicas deste projeto.</span>
+              <span>Sem imagens públicas deste projeto. Veja a descrição e as tecnologias ao lado.</span>
             </div>
           )}
         </div>
 
         <div className="modal-info">
-          <span className="cat-badge static">{p.category}</span>
+          <div className="m-badges">
+            <span className="cat-badge static">{p.category}</span>
+            <span className="ctx">{p.context} · {p.year}</span>
+          </div>
           <h3>{p.title}</h3>
           <p className="tagline">{p.tagline}</p>
+
+          <h4>O problema</h4>
+          <p>{p.problem}</p>
+
+          <h4>A solução</h4>
           <p>{p.description}</p>
 
-          <h4>Destaques técnicos</h4>
+          <h4>Destaques</h4>
           <ul className="ticks">
             {p.highlights.map((h) => (
               <li key={h}>{h}</li>
             ))}
           </ul>
 
-          <h4>Stack</h4>
-          <ul className="tags">
-            {p.stack.map((s) => (
-              <li key={s}>{s}</li>
+          <h4>Tecnologias e o papel de cada uma</h4>
+          <dl className="notes">
+            {p.notes.map((s) => (
+              <div key={s.tech}>
+                <dt>{s.tech}</dt>
+                <dd>{s.role}</dd>
+              </div>
             ))}
-          </ul>
+          </dl>
 
           <div className="modal-links">
             {p.links.map((l) => (
