@@ -377,3 +377,4 @@ button.chip { font: inherit; }
 .card-merit li::before, .merit-box li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); }
 .merit-box { margin: 18px 0 4px; }
 .merit-box li { font-size: 14.5px; margin-bottom: 2px; }
+.code { white-space: pre-wrap; overflow-wrap: anywhere; }

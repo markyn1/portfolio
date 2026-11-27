@@ -41,18 +41,12 @@ export function Hero() {
             <span className="k">const</span> <span className="v">marcos</span> = {'{'}
             {'\n  '}<span className="p">cargo</span>: <span className="s">'Full Stack'</span>,
             {'\n  '}<span className="p">experiencia</span>: <span className="s">'{profile.years} anos'</span>,
-            {'
-  '}<span className="p">linguagens</span>: [<span className="s">'TypeScript'</span>, <span className="s">'JavaScript'</span>, <span className="s">'Python'</span>, <span className="s">'Java'</span>, <span className="s">'Lua'</span>, <span className="s">'SQL'</span>],
-            {'
-  '}<span className="p">front</span>: [<span className="s">'Vue'</span>, <span className="s">'Nuxt'</span>, <span className="s">'Next.js'</span>, <span className="s">'React'</span>, <span className="s">'Tailwind'</span>],
-            {'
-  '}<span className="p">back</span>: [<span className="s">'NestJS'</span>, <span className="s">'Express'</span>, <span className="s">'Django'</span>, <span className="s">'FastAPI'</span>, <span className="s">'Prisma'</span>],
-            {'
-  '}<span className="p">dados</span>: [<span className="s">'PostgreSQL'</span>, <span className="s">'MariaDB'</span>, <span className="s">'MySQL'</span>, <span className="s">'Redis'</span>],
-            {'
-  '}<span className="p">infra</span>: [<span className="s">'Docker'</span>, <span className="s">'Nginx'</span>, <span className="s">'Linux'</span>, <span className="s">'CI/CD'</span>, <span className="s">'Samba'</span>],
-            {'
-  '}<span className="p">ia</span>: [<span className="s">'OpenAI'</span>, <span className="s">'Gemini'</span>, <span className="s">'MCP'</span>],
+            {'\n  '}<span className="p">linguagens</span>: [<span className="s">'TypeScript'</span>, <span className="s">'JavaScript'</span>, <span className="s">'Python'</span>, <span className="s">'Java'</span>, <span className="s">'Lua'</span>, <span className="s">'SQL'</span>],
+            {'\n  '}<span className="p">front</span>: [<span className="s">'Vue'</span>, <span className="s">'Nuxt'</span>, <span className="s">'Next.js'</span>, <span className="s">'React'</span>, <span className="s">'Tailwind'</span>],
+            {'\n  '}<span className="p">back</span>: [<span className="s">'NestJS'</span>, <span className="s">'Express'</span>, <span className="s">'Django'</span>, <span className="s">'FastAPI'</span>, <span className="s">'Prisma'</span>],
+            {'\n  '}<span className="p">dados</span>: [<span className="s">'PostgreSQL'</span>, <span className="s">'MariaDB'</span>, <span className="s">'MySQL'</span>, <span className="s">'Redis'</span>],
+            {'\n  '}<span className="p">infra</span>: [<span className="s">'Docker'</span>, <span className="s">'Nginx'</span>, <span className="s">'Linux'</span>, <span className="s">'CI/CD'</span>, <span className="s">'Samba'</span>],
+            {'\n  '}<span className="p">ia</span>: [<span className="s">'OpenAI'</span>, <span className="s">'Gemini'</span>, <span className="s">'MCP'</span>],
             {'\n  '}<span className="p">foco</span>: <span className="s">'do banco ao deploy'</span>,
             {'\n'}{'}'}
           </pre>
